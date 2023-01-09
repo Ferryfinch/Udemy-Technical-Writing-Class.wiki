@@ -1,14 +1,17 @@
 # Heading 1
-Here is my text.
+This is Technical Writing Class
 
-here is my additional text. 
-
-|col1|col2|col3
----|---|---
-|col1text|col2text|col3text
+this is table.
+|col1|col2|col3|
+---|---|---|
+|col1text|col2text|col3text|
 
 ## Heading 2
 this text intended to learn Technical Writing Classes.
+
+this is sample of picture
+
+
 
 example of table :
 |Information Type| Description |
