@@ -9,7 +9,7 @@ this is TOC with link
 #Table of Contents
 1. [Page Design ](#about-table-and-page-design)
 2. [File and Picture ](#about-file-and-picture)
-3. [link](#heading-4)
+3. [link](#link)
 
 ## about Table and page design
 
