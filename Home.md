@@ -1,6 +1,6 @@
 Welcome to the Udemy-Technical-Writing-Class wiki!
 
-# this is Table of Content.
+# Table of Content.
 
 Table of Contents without link
 1. [Topic Title ](#My-Topic-Title)
