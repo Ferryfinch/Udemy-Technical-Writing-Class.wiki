@@ -28,9 +28,9 @@ example of table :
 ### Heading 3
 This text intended to show how to part the pages.
 
-#Table of Contents
-1.[Topic Title ](#My-Topic-Title)
-2.[Topic Subtitle 2](#My-Topic-Subtitle)
+# Table of Contents
+1. [Topic Title ](#My-Topic-Title)
+2. [Topic Subtitle 2](#My-Topic-Subtitle)
 
 #### Heading 4
 This is example email of link.
