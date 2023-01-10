@@ -22,7 +22,7 @@ this is Table of Content.
 this is TOC with link
 #Table of Contents
 1. [Page Design ](#about-table-and-page-design)
-2.[Topic Subtitle 2] (#about-file-and-picture)
+2. [File and Picture ](#about-file-and-picture)
 
 ## about file and picture
 this text intended to learn Technical Writing Classes.
