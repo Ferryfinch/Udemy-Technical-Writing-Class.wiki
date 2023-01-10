@@ -11,7 +11,7 @@ this is TOC with link
 2. [File and Picture ](#about-file-and-picture)
 3. [link](#link)
 
-## about Table and page design
+## about Table
 
 this is table.
 |col1|col2|col3|
