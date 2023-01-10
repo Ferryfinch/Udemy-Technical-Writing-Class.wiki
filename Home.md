@@ -1,6 +1,6 @@
 Welcome to the Udemy-Technical-Writing-Class wiki!
 
-# about Table and page desing
+# about Table and page design
 
 this is table.
 |col1|col2|col3|
