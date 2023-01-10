@@ -15,9 +15,14 @@ example of table :
 |reference| provide additional information|
 
 this is Table of Content.
-# Table of Contents
+# Table of Contents without link
 1. [Topic Title ](#My-Topic-Title)
 2. [Topic Subtitle 2](#My-Topic-Subtitle)
+
+this is TOC with link
+#Table of Contents
+1. [Page Design ](#about-table-and-page-design)
+2.[Topic Subtitle 2] (#about-file-and-picture)
 
 ## about file and picture
 this text intended to learn Technical Writing Classes.
