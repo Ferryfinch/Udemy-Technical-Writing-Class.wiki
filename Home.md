@@ -31,4 +31,4 @@ This text intended to show how to part the pages.
 #### Heading 4
 This is example email of link.
 
-[ferryfinch@gmail.com] ( mailto:ferryfinch@gmail.com)
+[ferryfinch@gmail.com]( mailto:ferryfinch@gmail.com)
