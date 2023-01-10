@@ -14,6 +14,9 @@ this text intended to learn Technical Writing Classes.
 this is sample of picture link.
 https://github.com/Ferryfinch/Udemy-Technical-Writing-Class/blob/4b2e1fe7557a61af828307458964bea9b0e97316/sampel%20gambar%20tech%20writing.jpg
 
+this is sample of picture
+![ an image of cake ](https://github.com/Ferryfinch/Udemy-Technical-Writing-Class/blob/4b2e1fe7557a61af828307458964bea9b0e97316/sampel%20gambar%20tech%20writing.jpg)
+
 example of table :
 |Information Type| Description |
 ---|---
