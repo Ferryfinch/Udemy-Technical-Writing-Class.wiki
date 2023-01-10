@@ -9,7 +9,8 @@ this is table.
 ## Heading 2
 this text intended to learn Technical Writing Classes.
 
-this is sample of picture
+this is sample of picture link.
+
 
 
 
