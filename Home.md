@@ -1,3 +1,5 @@
+Welcome to the Udemy-Technical-Writing-Class wiki!
+
 # Heading 1
 This is Technical Writing Class
 
@@ -12,7 +14,6 @@ this text intended to learn Technical Writing Classes.
 this is sample of picture link.
 https://github.com/Ferryfinch/Udemy-Technical-Writing-Class/blob/4b2e1fe7557a61af828307458964bea9b0e97316/sampel%20gambar%20tech%20writing.jpg
 
-
 example of table :
 |Information Type| Description |
 ---|---
@@ -24,6 +25,6 @@ example of table :
 This text intended to show how to part the pages.
 
 #### Heading 4
-This is example.
+This is example email of link.
 
-Welcome to the Udemy-Technical-Writing-Class wiki!
+[ferryfinch@gmail.com] ( mailto:ferryfinch@gmail.com)
