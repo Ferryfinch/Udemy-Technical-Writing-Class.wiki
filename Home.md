@@ -7,11 +7,11 @@ Table of Contents without link
 2. [Topic Subtitle 2](#My-Topic-Subtitle)
 
 this is TOC with link
-1. [Page Design like table and other stuff](#about-table-and-page-design)
+1. [Page Design like table and other stuff](#about-page-design)
 2. [File and Picture](#about-file-and-picture)
 3. [link](#link)
 
-## Table
+## about page design
 
 this is table.
 |col1|col2|col3|
