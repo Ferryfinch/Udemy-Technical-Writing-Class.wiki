@@ -43,7 +43,7 @@ Email
 Youtube Video.
 <div align=”left”>
 	<a href=https://www.youtube.com/watch?v=3YxaaGgTQYM>
-		<img src=https://img.youtube.com/vi/3YxaaGgTQYM/0.jpg style=”width:100%;”>
+		<img src=https://img.youtube.com/vi/y8AWFf7EAc4/0.jpg style=”width:100%;”>
 	</a>
 </div>
 
