@@ -21,25 +21,31 @@ To make your work easier, there are several templates that represent the differe
 
 _In this section provide a brief summary of the conceptual information you plan to provide. This would allow the users to understand what they will find on this page._
 
+the point is brief summary of project
+
 **Detailed Overview.**
 
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+
+The point is detailed, always visual.
 
 **Example.**
 
 _This section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
+essensetial.
+
 ## task
 
 **Summary**
 
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
 
-** Prerequisites**
+**Prerequisites**
 
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
 
-** Steps**
+**Steps**
 
 
 # Student's Directory.
