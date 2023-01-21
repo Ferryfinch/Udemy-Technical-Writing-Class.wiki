@@ -7,69 +7,69 @@ Calculator is tool to perform calculations, ranging from basic arithmetic to com
 
 ### Calculator in Application summary.
 
-The common modern calculator have rectangular shape with 20 buttons and 1 panel shown the number calculated. the application could be used to Addition, Subtraction, Multiplication, Division, and more complex calculation. Calculator have feature to cancel the calculation and 
+The common modern calculator have rectangular shape with 20 buttons and 1 panel shown the number calculated. the application could be used to Addition, Subtraction, Multiplication, Division, and more complex calculation. Calculator have feature to cancel the calculation and cancel the last number of calculation, and also have Memory Recall to see the number that ever been stored in the device. Most people use it for the basic calculation.
 
-### **Detailed Overview.**
+### The Calculator Application feature.
 
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+The common Calculator provide :
 
-The point is detailed, always visual.
+feature 1 : Number Panel.
 
-the products provide :
+feature 2 : Clear Entry Button.
 
-feature 1 : take a note.
+feature 3 : Clear Button.
 
-feature 2 : new notes.
+feature 4 : Backspace Button.
 
-feature 3 : menu.
+feature 5 : Division Button.
 
-feature 4 : Bold Font.
+feature 6 : Multiply Button.
 
-feature 5 : Italic Font.
+feature 7 : Subtraction Button.
 
-feature 6 : Underline Font.
+feature 8 : Addition Button.
 
-feature 7 : Strikethrough Font.
+feature 9 : Number 0 to 9 Button.
 
-feature 8 : Toggle Bullets
+Feature 10 : Plus/Minus Button.
 
-feature 9 : add image.
+Feature 11 : Commas Button.
+
+Feature 12 : Equal Button.
 
 ### **Example.**
 
-![sticky notes image](https://github.com/Ferryfinch/Udemy-Technical-Writing-Class/blob/202b76a419d2b86195d1d887b25807335029f09b/sticky%20notes%20for%20technical%20writing%20class.jpg)
+![Calculator image](https://github.com/Ferryfinch/Udemy-Technical-Writing-Class/blob/aaf956f6c33b63af449e7ffa82c9088fef4bac02/gambar%20kalkulator.jpg)
 
-## How to Use Stiky Notes
+## How to calculate grandma coffee and sandwich with calculator
 
 ### **Summary**
 
-Sticky notes have task to save everything end-user want to write down.
-
+Calculator can calculate how much grandma need to pay her coffee and sandwich with several way.
 
 ### **Prerequisites**
 
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+To calculate how much grandma need to pay for coffee and sandwich, the calculator need to know of how many prices for both item. The coffee price is 1$ and sandwich is 2$ and operate the calculator to calculate the total number.
 
-With the Bold, Italic, Underline, and strikethrough features, end-users can write everything they want with a sign to make mind-mapping of easier. A color Change feature to can easily make end users put a classification of things they like to create.
 
 ### **Steps**
 
-how to write on Sticky Notes in WIndows 10.
+how to calculate how much grandma need to pay her coffee and sandwich with several way
 
-1. Search Sticky Notes Application from search table.
-2. click Sticky Notes logo, the sticky notes window should appear.
-3. direct cursor to place in which having 'take a note...'
-4. If there is twinkle short line already at the left 'take a note...', then no need to direct cursor and user can start to write. 
+1. turn on the calculator.
+2. press number 1 button.
+3. press addition button with mark +
+4. press number 2 button.
+5. press '=' mark to get the total number.
+
 
 ### **Result**
 
-_In this section provide information on the expected results, once the user performs the steps of the task._
-
-By using the 4 steps, user can write everything they want.
+By using the 5 steps, Grandma must be know how much she need to pay for her coffee and sandwich.
 
 ### **Example**
 
-( put picture of how to use the 4 steps.. 
+( No Picture )
 
 # Reference
 
